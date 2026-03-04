@@ -1,0 +1,18 @@
+{
+  "name": "Vantage Listing Import",
+  "description": "AI-powered listing agreement import for Vantage Real Estate Services. Upload a signed listing agreement PDF, review extracted data, and create a property listing on your Monday.com board.",
+  "oauth_scopes": [
+    "boards:read",
+    "boards:write",
+    "me:read",
+    "users:read"
+  ],
+  "features": [
+    {
+      "type": "board_view",
+      "name": "Listing Import",
+      "description": "Upload a listing agreement PDF and create a property record on your board.",
+      "url": ""
+    }
+  ]
+}
